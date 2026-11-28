@@ -1,0 +1,4 @@
+interface:
+  display_name: "分階段開發與一鍵交接"
+  short_description: "依階段完成驗證、更新交接並產生下一階段複製提示詞"
+  default_prompt: "請使用 $staged-development-handoff 接續目前專案，完成本階段並產生下一階段提示詞。"
