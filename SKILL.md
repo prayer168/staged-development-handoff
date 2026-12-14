@@ -1,5 +1,7 @@
 ---
 name: staged-development-handoff
+metadata:
+  version: 1.0.0
 description: 為明確要求分階段執行、每階段停下並產生可一鍵複製接續提示詞的開發或製作專案，維護可驗證進度與跨對話交接。一般未要求階段停點的任務不套用。
 ---
 
